@@ -61,3 +61,28 @@ npx tsx tokenization.ts
 ```
 
 You should see the table print out in your terminal.
+
+```
+=== Tokenization Explorer ===
+
+Input                              Tokens    Chars     Ratio
+-----------------------------------------------------------------
+Plain prose                        14        23        1.6 chars/token
+Same, uppercase                    17        23        1.4 chars/token
+CamelCase identifier               16        17        1.1 chars/token
+Snake_case identifier              18        22        1.2 chars/token
+TypeScript function                30        68        2.3 chars/token
+English equivalent                 22        72        3.3 chars/token
+Common word                        8         7         0.9 chars/token
+Rare word                          23        45        2.0 chars/token
+Your company name                  10        8         0.8 chars/token
+Small number                       9         2         0.2 chars/token
+Large number                       14        16        1.1 chars/token
+Number as words                    16        45        2.8 chars/token
+
+=== Practical Cost Estimation ===
+
+System prompt + user message: 72 tokens
+Estimated input cost: $0.000216
+(Output tokens billed separately on actual call)
+```
